@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+#captcha-container {
+    margin: 20px auto;
+}
+
+#captcha-image {
+    max-width: 100%;
+    height: auto;
+}
+
+#captcha-text {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 10px;
+}
